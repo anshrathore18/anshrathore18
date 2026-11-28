@@ -26,5 +26,5 @@
 
 ## Connect With Me
 
-- LinkedIn: [linkedin.com/in/ansh-rathore-2ba1](https://www.linkedin.com/in/ansh-rathore-2ba1)
+- LinkedIn: [linkedin.com/in/ansh-rathore-2ba187431](https://www.linkedin.com/in/ansh-rathore-2ba187431)
 - Email: thakuranshrathore18@gmail.com
